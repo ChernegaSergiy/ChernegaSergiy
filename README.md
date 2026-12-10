@@ -40,6 +40,22 @@ I'm working on various open-source tools and systems:
 - Repurposing unconventional hardware for practical development tasks
 - Familiar with popular tools such as SQLite, Telegram Bot API, and Git
 
+### Languages and Tools
+ 
+<p>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/php/php-original.svg" alt="PHP" title="PHP"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/c/c-original.svg" alt="C" title="C"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/css3/css3-original.svg" alt="CSS3" title="CSS3"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/git/git-original.svg" alt="Git" title="Git"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/telegram.svg" alt="Telegram" title="Telegram"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/bash/bash-original.svg" alt="Bash" title="Bash"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/android/android-original.svg" alt="Android" title="Android"></code>
+</p>
+
 ### Contact
 
 You can reach me at [serhii.cherneha@cssm.pp.ua](mailto:serhii.cherneha@cssm.pp.ua) or via Telegram [@ChernegaSergiy](https://t.me/ChernegaSergiy).
