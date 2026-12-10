@@ -44,6 +44,7 @@ I'm working on various open-source tools and systems:
  
 <p>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/php/php-original.svg" alt="PHP" title="PHP"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/symfony/symfony-original.svg" alt="Symfony" title="Symfony"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/c/c-original.svg" alt="C" title="C"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/python/python-original.svg" alt="Python" title="Python"></code>
