@@ -68,7 +68,6 @@ I'm working on various open-source tools and systems:
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/latex/latex-original.svg" alt="LaTeX" title="LaTeX"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/android/android-original.svg" alt="Android" title="Android"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/fedora/fedora-original.svg" alt="Fedora" title="Fedora"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/telegram.svg" alt="Telegram" title="Telegram"></code>
 </p>
 
 ### Contact
