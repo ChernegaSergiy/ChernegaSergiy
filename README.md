@@ -39,21 +39,29 @@ I'm working on various open-source tools and systems:
 - PHP, JavaScript, C, C++ programming languages
 - Repurposing unconventional hardware for practical development tasks
 - Familiar with popular tools such as SQLite, Telegram Bot API, and Git
-
+ 
 ### Languages and Tools
  
 <p>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/php/php-original.svg" alt="PHP" title="PHP"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/c/c-original.svg" alt="C" title="C"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/python/python-original.svg" alt="Python" title="Python"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/rust/rust-original.svg" alt="Rust" title="Rust"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/java/java-original.svg" alt="Java" title="Java"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/kotlin/kotlin-original.svg" alt="Kotlin" title="Kotlin"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/html5/html5-original.svg" alt="HTML5" title="HTML5"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/css3/css3-original.svg" alt="CSS3" title="CSS3"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/sass/sass-original.svg" alt="Sass" title="Sass"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/svelte/svelte-original.svg" alt="Svelte" title="Svelte"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/git/git-original.svg" alt="Git" title="Git"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/telegram.svg" alt="Telegram" title="Telegram"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/bash/bash-original.svg" alt="Bash" title="Bash"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/android/android-original.svg" alt="Android" title="Android"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/telegram.svg" alt="Telegram" title="Telegram"></code>
 </p>
 
 ### Contact
