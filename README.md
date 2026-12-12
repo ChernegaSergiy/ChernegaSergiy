@@ -47,6 +47,7 @@ I'm working on various open-source tools and systems:
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/symfony/symfony-original.svg" alt="Symfony" title="Symfony"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/c/c-original.svg" alt="C" title="C"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/python/python-original.svg" alt="Python" title="Python"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript"></code>
@@ -69,7 +70,6 @@ I'm working on various open-source tools and systems:
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/android/android-original.svg" alt="Android" title="Android"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/linux/linux-original.svg" alt="Linux" title="Linux"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/fedora/fedora-original.svg" alt="Fedora" title="Fedora"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino"></code>
 </p>
 
 ### Contact
