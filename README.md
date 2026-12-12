@@ -69,6 +69,7 @@ I'm working on various open-source tools and systems:
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/android/android-original.svg" alt="Android" title="Android"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/linux/linux-original.svg" alt="Linux" title="Linux"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/fedora/fedora-original.svg" alt="Fedora" title="Fedora"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino"></code>
 </p>
 
 ### Contact
