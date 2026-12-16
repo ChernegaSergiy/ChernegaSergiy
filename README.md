@@ -31,7 +31,7 @@ I'm working on various open-source tools and systems:
 
 - [newlandpe/BindingManager](https://github.com/newlandpe/BindingManager) — PocketMine-MP plugin for binding player accounts to Telegram
 - [table-magic](https://github.com/ChernegaSergiy/table-magic) — PHP library for creating and manipulating console tables
-- [machinima-bot](https://github.com/morfeditorial/machinima-bot) — Telegram chatbot supporting Ukrainian machinima creator community
+- [morfeditorial/machinima-bot](https://github.com/morfeditorial/machinima-bot) — Telegram chatbot supporting Ukrainian machinima creator community
 
 ### Skills
 
