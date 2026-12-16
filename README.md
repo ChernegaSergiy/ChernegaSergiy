@@ -28,7 +28,6 @@ I'm working on various open-source tools and systems:
 - [netbsd-wii-monitor-bot](https://github.com/ChernegaSergiy/netbsd-wii-monitor-bot) — Telegram bot monitoring a website hosted on Nintendo Wii running NetBSD
 - [j3-server-setup](https://github.com/ChernegaSergiy/j3-server-setup) — setup guide for development on Android 5-6 with TermOnePlus, including manual Ngrok installation for armv7l and zsh with PowerLevel10k
 - [xauth-ecosystem/xauth-pmmp](https://github.com/xauth-ecosystem/xauth-pmmp) — authentication and authorization system for Minecraft: Bedrock Edition servers
-
 - [newlandpe/BindingManager](https://github.com/newlandpe/BindingManager) — PocketMine-MP plugin for binding player accounts to Telegram
 - [table-magic](https://github.com/ChernegaSergiy/table-magic) — PHP library for creating and manipulating console tables
 - [morfeditorial/machinima-bot](https://github.com/morfeditorial/machinima-bot) — Telegram chatbot supporting Ukrainian machinima creator community
